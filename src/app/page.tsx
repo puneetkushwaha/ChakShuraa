@@ -20,7 +20,7 @@ export default function LandingPage() {
 
   return (
     <div className="min-h-screen bg-military-900 text-white overflow-x-hidden font-sans">
-      
+
       {/* HERO SECTION */}
       <section className="relative w-full h-[100vh] overflow-hidden bg-military-900">
         <div className="absolute inset-0 z-0">
@@ -173,7 +173,7 @@ export default function LandingPage() {
                 Strategic Intelligence & Surveillance Network for Global Defence Technologies.
               </p>
             </div>
-            
+
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-10 md:gap-20 w-full lg:w-auto text-center sm:text-left">
               <div className="space-y-4">
                 <h4 className="text-[10px] font-mono text-white uppercase tracking-[0.4em] mb-6">Protocols</h4>
@@ -200,7 +200,7 @@ export default function LandingPage() {
               </div>
             </div>
           </div>
-          
+
           <div className="mt-20 pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
             <div className="text-gray-700 text-[9px] md:text-[10px] font-mono uppercase tracking-[0.3em] text-center md:text-left">
               © 2024 Chakshura Strategic Intelligence Radar. Restricted Access // Classified-VNT.

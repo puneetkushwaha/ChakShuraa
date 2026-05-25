@@ -3,14 +3,14 @@
 import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { 
-  LayoutDashboard, 
-  Search, 
-  TrendingUp, 
-  Activity, 
-  Merge, 
-  AlertCircle, 
-  Settings, 
+import {
+  LayoutDashboard,
+  Search,
+  TrendingUp,
+  Activity,
+  Merge,
+  AlertCircle,
+  Settings,
   MessageSquare,
   Shield,
   LogOut,
@@ -50,7 +50,7 @@ const Sidebar = ({ isOpen, setIsOpen }: { isOpen: boolean, setIsOpen: (val: bool
         setProfile({ name: data.name, designation: data.clearance === 'Level 4' ? 'Strategic Intelligence Unit' : 'Research Directorate' });
       }
     };
-    
+
     updateProfile();
     window.addEventListener('storage', updateProfile);
     return () => window.removeEventListener('storage', updateProfile);
@@ -86,11 +86,10 @@ const Sidebar = ({ isOpen, setIsOpen }: { isOpen: boolean, setIsOpen: (val: bool
           <Link
             href="/chat"
             onClick={() => setIsOpen(false)}
-            className={`flex items-center gap-3 px-5 py-4 rounded-2xl transition-all duration-500 group relative overflow-hidden border ${
-              pathname === '/chat' 
-                ? 'bg-neon-cyan border-neon-cyan text-military-900 font-bold shadow-[0_0_30px_rgba(0,243,255,0.4)]' 
+            className={`flex items-center gap-3 px-5 py-4 rounded-2xl transition-all duration-500 group relative overflow-hidden border ${pathname === '/chat'
+                ? 'bg-neon-cyan border-neon-cyan text-military-900 font-bold shadow-[0_0_30px_rgba(0,243,255,0.4)]'
                 : 'bg-white/[0.04] text-gray-300 border-white/5 hover:bg-white/[0.08] hover:text-white hover:border-neon-cyan/40 hover:shadow-[0_0_20px_rgba(0,243,255,0.1)]'
-            }`}
+              }`}
           >
             <div className={`transition-all duration-500 ${pathname === '/chat' ? 'text-military-900 scale-110' : 'text-neon-cyan group-hover:scale-110'}`}>
               <MessageSquare size={20} />
@@ -110,11 +109,10 @@ const Sidebar = ({ isOpen, setIsOpen }: { isOpen: boolean, setIsOpen: (val: bool
             key={item.href}
             href={item.href}
             onClick={() => setIsOpen(false)}
-            className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-300 group ${
-              pathname === item.href 
-                ? 'bg-neon-cyan text-military-900 font-bold shadow-[0_0_15px_rgba(0,243,255,0.2)]' 
+            className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-300 group ${pathname === item.href
+                ? 'bg-neon-cyan text-military-900 font-bold shadow-[0_0_15px_rgba(0,243,255,0.2)]'
                 : 'text-gray-400 hover:bg-white/5 hover:text-white'
-            }`}
+              }`}
           >
             <span className={`${pathname === item.href ? 'text-military-900' : 'group-hover:text-neon-cyan'} transition-colors`}>
               {item.icon}
@@ -139,11 +137,11 @@ const Sidebar = ({ isOpen, setIsOpen }: { isOpen: boolean, setIsOpen: (val: bool
 
       <div className="p-4 border-t border-white/5 mt-auto bg-[#0a1422]">
         <div className="px-4 py-3 flex flex-col mb-2">
-           <span className="text-sm font-bold text-white tracking-wide">{profile.name}</span>
-           <span className="text-[10px] text-gray-500 font-mono uppercase tracking-[0.2em] mt-1">{profile.designation}</span>
+          <span className="text-sm font-bold text-white tracking-wide">{profile.name}</span>
+          <span className="text-[10px] text-gray-500 font-mono uppercase tracking-[0.2em] mt-1">{profile.designation}</span>
         </div>
 
-        <button 
+        <button
           onClick={handleLogout}
           className="flex items-center gap-3 px-4 py-3 w-full rounded-xl text-gray-400 hover:bg-neon-orange/10 hover:text-neon-orange transition-all group"
         >
